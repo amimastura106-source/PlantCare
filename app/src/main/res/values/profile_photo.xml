@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_photo_cd">Foto profil, ketuk untuk mengubah</string>
+    <string name="profile_photo_change">Ganti foto</string>
+    <string name="profile_photo_remove">Hapus foto</string>
+    <string name="profile_photo_failed">Foto tidak bisa dimuat. Coba pilih gambar lain.</string>
+    <string name="profile_photo_removed">Foto profil dihapus</string>
+
+    <style name="ShapeCircle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
